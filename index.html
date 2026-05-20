@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YBAA MODS - ETS2 Vehicle & Caroserie Mods</title>
+    <link rel="stylesheet" href="asset/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans flex flex-col min-h-screen">
+
+    <nav class="bg-gray-900 border-b border-gray-800 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="text-xl font-bold tracking-wider text-amber-500 flex items-center gap-2">
+                    <i class="fa-solid fa-truck-moving"></i> YBAA <span class="text-white">MODS</span>
+                </div>
+                
+                <div class="flex space-x-4 md:space-x-6 items-center text-sm md:text-base">
+                    <a href="index.html" class="border-b-2 border-amber-500 pb-1 font-semibold text-amber-500"><i class="fa-solid fa-house sm:mr-1"></i> <span class="hidden sm:inline">Home</span></a>
+                    <a href="about.html" class="hover:text-amber-400 transition hidden sm:inline"><i class="fa-solid fa-circle-info mr-1"></i> About</a>
+                    <a href="contact.html" class="hover:text-amber-400 transition"><i class="fa-solid fa-envelope sm:mr-1"></i> <span class="hidden sm:inline">Contact</span></a>
+                    <a href="signin.html" class="hover:text-amber-400 transition"><i class="fa-solid fa-right-to-bracket sm:mr-1"></i> <span class="hidden sm:inline">Sign In</span></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="hero-container">
+        <video autoplay loop muted playsinline class="video-bg">
+            <source src="asset/video_1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+
+        <div class="hero-content">
+            <div class="inline-block bg-amber-500/10 text-amber-500 px-3 py-1 rounded-full text-xs md:text-sm font-semibold mb-4 md:mb-6 border border-amber-500/20 backdrop-blur-sm">
+                <i class="fa-solid fa-cubes mr-1"></i> Premium 3D Vehicle Modding
+            </div>
+            
+            <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold mb-4 md:mb-6 tracking-tight text-white leading-tight">
+                Bawa Pengalaman Berkendara <br class="hidden sm:inline"><span class="text-amber-500">ETS2 ke Tingkat Maksimal</span>
+            </h1>
+            
+            <p class="text-sm md:text-lg text-gray-300 max-w-2xl mb-8 md:mb-10 leading-relaxed px-2">
+                Download dan jelajahi modifikasi truk, bus, dan bak karoseri khas Indonesia dengan detail tinggi, tekstur realistis, dan optimasi performa terbaik untuk Euro Truck Simulator 2.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 justify-center w-full max-w-sm sm:max-w-none mx-auto">
+                <a href="#katalog" class="bg-amber-500 text-gray-900 px-6 py-3 rounded-lg font-bold hover:bg-amber-400 shadow-lg shadow-amber-500/20 transition text-center text-sm md:text-base">
+                    <i class="fa-solid fa-images mr-1"></i> Lihat Katalog Mod
+                </a>
+                <a href="about.html" class="bg-gray-800/80 text-gray-200 border border-gray-700 px-6 py-3 rounded-lg font-medium hover:bg-gray-700 transition text-center backdrop-blur-sm text-sm md:text-base">
+                    Tentang Workshop
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <section id="katalog" class="catalog-section bg-gray-900">
+        <div class="text-center">
+            <h2 class="text-3xl font-bold text-white tracking-tight"><i class="fa-solid fa-layer-group text-amber-500 mr-2"></i>Katalog Mod Terpopuler</h2>
+            <p class="text-gray-400 text-sm mt-2">Pilih dan unduh mod buatan YBAA Workshop yang telah dioptimasi</p>
+        </div>
+
+        <div class="catalog-grid">
+            <div class="mod-card">
+                <div class="text-amber-500 text-3xl mb-4"><i class="fa-solid fa-truck"></i></div>
+                <h3 class="text-xl font-bold text-white mb-2">Hino Ranger Hino 500</h3>
+                <p class="text-gray-400 text-sm mb-4">Mod truk medium dengan akurasi sasis tinggi, animasi interior lengkap, dan support berbagai varian transmisi lokal.</p>
+                <div class="flex justify-between items-center border-t border-gray-700/50 pt-4 text-xs">
+                    <span class="text-gray-500"><i class="fa-solid fa-code-branch mr-1"></i>v1.49 - v1.50</span>
+                    <span class="text-amber-500 font-bold bg-amber-500/10 px-2.5 py-1 rounded"><i class="fa-solid fa-circle-check mr-1"></i>Free Mod</span>
+                </div>
+            </div>
+
+            <div class="mod-card">
+                <div class="text-amber-500 text-3xl mb-4"><i class="fa-solid fa-trailer"></i></div>
+                <h3 class="text-xl font-bold text-white mb-2">Bak Karoseri Kayu Malang</h3>
+                <p class="text-gray-400 text-sm mb-4">Mod variasi bak truk kayu khas Jawa Timuran dengan detail jepitan besi, detail gembokan, dan tekstur kayu HD.</p>
+                <div class="flex justify-between items-center border-t border-gray-700/50 pt-4 text-xs">
+                    <span class="text-gray-500"><i class="fa-solid fa-code-branch mr-1"></i>All Versions</span>
+                    <span class="text-amber-500 font-bold bg-amber-500/10 px-2.5 py-1 rounded"><i class="fa-solid fa-circle-check mr-1"></i>Free Mod</span>
+                </div>
+            </div>
+
+            <div class="mod-card">
+                <div class="text-amber-500 text-3xl mb-4"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                <h3 class="text-xl font-bold text-white mb-2">Dutro/Canter Custom Sasis</h3>
+                <p class="text-gray-400 text-sm mb-4">Modifikasi sasis pendek dan panjang untuk truk light-duty. Pilihan tepat untuk kamu yang suka muatan berat (overload).</p>
+                <div class="flex justify-between items-center border-t border-gray-700/50 pt-4 text-xs">
+                    <span class="text-gray-500"><i class="fa-solid fa-code-branch mr-1"></i>v1.48 - v1.50</span>
+                    <span class="text-amber-500 font-bold bg-amber-500/10 px-2.5 py-1 rounded"><i class="fa-solid fa-circle-check mr-1"></i>Free Mod</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-500 text-center py-6 border-t border-gray-800 text-xs mt-auto">
+        <p>&copy; 2026 YBAA MODS. UTS Pemrograman Web - Teknik Komputer.</p>
+    </footer>
+
+</body>
+</html>

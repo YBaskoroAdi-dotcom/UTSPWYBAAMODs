@@ -1,0 +1,99 @@
+/* Container Utama */
+.hero-container {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 64px); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #030712; 
+}
+
+/* Kunci Responsivitas Video */
+.video-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%); /* Memastikan video selalu presisi di tengah layar */
+    z-index: 0;
+}
+
+/* Lapisan Gelap */
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(3, 7, 18, 0.78); /* Sedikit digelapkan agar teks di HP makin kontras */
+    z-index: 1;
+}
+
+/* Konten Teks & Tombol */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    width: 100%;
+    max-width: 800px;
+    padding: 24px; /* Jarak aman agar teks tidak mentok ke pinggir layar HP */
+    box-sizing: border-box;
+}
+
+/* Optimasi Khusus Layar HP (Breakpoint Responsif) */
+@media (max-width: 640px) {
+    .hero-container {
+        min-height: calc(100vh - 56px); /* Menyesuaikan tinggi navbar HP yang biasanya lebih kecil */
+    }
+    .hero-content {
+        padding: 16px;
+    }
+}
+
+/* Struktur Grid Katalog */
+.catalog-section {
+    padding: 60px 24px;
+    max-width: 1152px;
+    margin: 0 auto;
+}
+
+.catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+/* Kartu Mod (Glassmorphism Style) */
+.mod-card {
+    background-color: rgba(31, 41, 55, 0.5);
+    border: 1px border;
+    border-color: rgba(75, 85, 99, 0.4);
+    border-radius: 16px;
+    padding: 24px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(4px);
+}
+
+.mod-card:hover {
+    transform: translateY(-5px);
+    border-color: #f59e0b; /* Bingkai berubah kuning amber saat diarahkan kursor */
+    box-shadow: 0 10px 20px rgba(245, 158, 11, 0.1);
+}
+
+/* Responsivitas Grid Katalog */
+@media (min-width: 640px) {
+    .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .catalog-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
